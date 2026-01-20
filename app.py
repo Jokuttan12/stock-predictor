@@ -16,7 +16,7 @@ if st.button("🚀 Predict", type="primary"):
     with st.spinner("Analyzing..."):
         # Download data
         data = yf.download(ticker, period="2y", progress=False)['Close']
-        
+        data=
         if len(data) < 100:
             st.error("❌ Need more data")
         else:
